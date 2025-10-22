@@ -1,0 +1,17 @@
+[package]
+name = "chat_room"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.40", features = ["full"] }
+bytes = "1.7"
+async-trait = "0.1"
+
+[[bin]]
+name = "chat_server"
+path = "src/server_main.rs"
+
+[[bin]]
+name = "chat_client"
+path = "src/client_main.rs"
